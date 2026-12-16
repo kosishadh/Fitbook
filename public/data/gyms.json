@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Iron District",
+    "slug": "iron-district",
+    "description": "A focused strength and conditioning gym.",
+    "address": "Kupondole",
+    "city": "Lalitpur",
+    "rating": 4.8,
+    "priceRange": "NPR 800-1500",
+    "facilities": ["Free weights", "Showers", "Strength floor"],
+    "image": "images/iron-district.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Metal Fitness",
+    "slug": "metal-fitness",
+    "description": "Community-driven weight training and functional fitness studio.",
+    "address": "Gothatar",
+    "city": "Kathmandu",
+    "rating": 4.6,
+    "priceRange": "NPR 600-1200",
+    "facilities": ["Free weights", "Squat racks", "Cardio zone", "Lockers"],
+    "image": "images/metal-fitness.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Summit Barbell Club",
+    "slug": "summit-barbell-club",
+    "description": "Powerlifting and Olympic weightlifting facility with calibrated plates.",
+    "address": "Jhamsikhel",
+    "city": "Lalitpur",
+    "rating": 4.9,
+    "priceRange": "NPR 1000-1800",
+    "facilities": ["Olympic platforms", "Free weights", "Coaching", "Showers"],
+    "image": "images/summit-barbell-club.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Pulse Movement Studio",
+    "slug": "pulse-movement-studio",
+    "description": "Boutique studio specializing in HIIT, cycling, and mobility classes.",
+    "address": "Lazimpat",
+    "city": "Kathmandu",
+    "rating": 4.7,
+    "priceRange": "NPR 900-1600",
+    "facilities": ["Cycling studio", "Group class room", "Showers", "Lockers"],
+    "image": "images/pulse-movement-studio.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Patan Core & Conditioning",
+    "slug": "patan-core-and-conditioning",
+    "description": "Modern training space combining Pilates, kettlebells, and core conditioning.",
+    "address": "Pulchowk",
+    "city": "Lalitpur",
+    "rating": 4.7,
+    "priceRange": "NPR 850-1500",
+    "facilities": ["Pilates mats", "Kettlebells", "Changing rooms", "Cafe"],
+    "image": "images/patan-core-and-conditioning.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Himalayan Combat & Fitness",
+    "slug": "himalayan-combat-and-fitness",
+    "description": "Boxing, Muay Thai conditioning, and high-intensity turf workouts.",
+    "address": "New Baneshwor",
+    "city": "Kathmandu",
+    "rating": 4.5,
+    "priceRange": "NPR 750-1400",
+    "facilities": ["Heavy bags", "Boxing ring", "Turf lane", "Showers"],
+    "image": "images/himalayan-combat-and-fitness.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Zenith Athletic House",
+    "slug": "zenith-athletic-house",
+    "description": "Full-service fitness center with sauna recovery and guided group sessions.",
+    "address": "Maharajgunj",
+    "city": "Kathmandu",
+    "rating": 4.8,
+    "priceRange": "NPR 1200-2200",
+    "facilities": ["Strength floor", "Cardio deck", "Steam & sauna", "Parking"],
+    "image": "images/zenith-athletic-house.jpg"
+  },
+  {
+    "id": 8,
+    "name": "South Valley Yoga & Flow",
+    "slug": "south-valley-yoga-and-flow",
+    "description": "Calm movement studio offering Vinyasa, Yin yoga, and recovery sessions.",
+    "address": "Sanepa",
+    "city": "Lalitpur",
+    "rating": 4.9,
+    "priceRange": "NPR 700-1300",
+    "facilities": ["Heated studio", "Yoga props", "Herbal tea bar", "Lockers"],
+    "image": "images/south-valley-yoga-and-flow.jpg"
+  }
+]
