@@ -1,0 +1,243 @@
+
+[
+  {
+    "id": 1,
+    "gymId": 1,
+    "name": "Rishav Maharjan",
+    "speciality": "Strength & Conditioning",
+    "bio": "Experienced gym trainer helping members build strength, improve technique, and develop balanced fitness routines.",
+    "rating": 4.8,
+    "image": "images/trainer-rishav-maharjan.jpg",
+    "certifications": ["Certified Personal Trainer", "Strength and Conditioning"]
+  },
+  {
+    "id": 2,
+    "gymId": 1,
+    "name": "Sandeep Tamang",
+    "speciality": "Strongman Training",
+    "bio": "Specialises in strongman techniques, including loaded carries, atlas stone lifting, and functional strength challenges.",
+    "rating": 4.9,
+    "image": "images/trainer-sandeep-tamang.jpg",
+    "certifications": ["Strongman Coaching Certification", "Advanced Strength Training"]
+  },
+  {
+    "id": 3,
+    "gymId": 1,
+    "name": "Shubhamta S. Sunar",
+    "speciality": "Calisthenics",
+    "bio": "Teaches bodyweight mastery, including muscle-ups, handstands, planche progressions, and advanced body control.",
+    "rating": 4.7,
+    "image": "images/trainer-shubhamta-sunar.jpg",
+    "certifications": ["Calisthenics Coaching", "Bodyweight Training Specialist"]
+  },
+  {
+    "id": 4,
+    "gymId": 2,
+    "name": "Danis Rai",
+    "speciality": "Strength & Conditioning",
+    "bio": "Helps members develop consistent training habits through structured resistance training and personalised gym programmes.",
+    "rating": 4.7,
+    "image": "images/trainer-danis-rai.jpg",
+    "certifications": ["Certified Personal Trainer", "Resistance Training"]
+  },
+  {
+    "id": 5,
+    "gymId": 2,
+    "name": "Jassita Gurung",
+    "speciality": "Powerlifting",
+    "bio": "Specialises in squat, bench press, and deadlift technique, helping lifters improve performance and competition readiness.",
+    "rating": 4.9,
+    "image": "images/trainer-jassita-gurung.jpg",
+    "certifications": ["Powerlifting Coaching", "Advanced Barbell Training"]
+  },
+  {
+    "id": 6,
+    "gymId": 2,
+    "name": "Daniel Thapa",
+    "speciality": "Gymnastics Strength",
+    "bio": "Combines gymnastics fundamentals with strength training, teaching rings work, body control, and advanced movement skills.",
+    "rating": 4.8,
+    "image": "images/trainer-daniel-thapa.jpg",
+    "certifications": ["Gymnastics Coaching", "Movement Training"]
+  },
+  {
+    "id": 7,
+    "gymId": 3,
+    "name": "Dayahang Rai",
+    "speciality": "Strength & Conditioning",
+    "bio": "Guides members through structured strength programmes with an emphasis on lifting technique and progressive training.",
+    "rating": 4.8,
+    "image": "images/trainer-dayahang-rai.jpg",
+    "certifications": ["Certified Personal Trainer", "Strength Programming"]
+  },
+  {
+    "id": 8,
+    "gymId": 3,
+    "name": "Bipin Karki",
+    "speciality": "Olympic Weightlifting",
+    "bio": "Focuses on the snatch and clean and jerk, teaching explosive power, barbell technique, and weightlifting fundamentals.",
+    "rating": 4.9,
+    "image": "images/trainer-bipin-karki.jpg",
+    "certifications": ["Olympic Weightlifting Coaching", "Barbell Technique"]
+  },
+  {
+    "id": 9,
+    "gymId": 3,
+    "name": "Smriti Ghale",
+    "speciality": "Kettlebell Sport",
+    "bio": "Teaches kettlebell sport movements such as long cycle, jerk, and snatch with a focus on endurance and efficient technique.",
+    "rating": 4.7,
+    "image": "images/trainer-smriti-ghale.jpg",
+    "certifications": ["Kettlebell Instructor", "Functional Fitness Coaching"]
+  },
+  {
+    "id": 10,
+    "gymId": 4,
+    "name": "Shiwali Shrestha",
+    "speciality": "Strength & Conditioning",
+    "bio": "Creates accessible strength and fitness programmes for members of different experience levels.",
+    "rating": 4.8,
+    "image": "images/trainer-shiwali-shrestha.jpg",
+    "certifications": ["Certified Personal Trainer", "Group Fitness Instruction"]
+  },
+  {
+    "id": 11,
+    "gymId": 4,
+    "name": "Sagar Shrestha",
+    "speciality": "Indoor Cycling",
+    "bio": "Leads energetic indoor cycling sessions combining interval training, endurance challenges, and rhythm-based riding.",
+    "rating": 4.9,
+    "image": "images/trainer-sagar-shrestha.jpg",
+    "certifications": ["Indoor Cycling Instructor", "Group Exercise Certification"]
+  },
+  {
+    "id": 12,
+    "gymId": 4,
+    "name": "Krishna KC",
+    "speciality": "Animal Flow",
+    "bio": "Teaches ground-based movement sequences inspired by animal locomotion, developing coordination, mobility, and body control.",
+    "rating": 4.8,
+    "image": "images/trainer-krishna-kc.jpg",
+    "certifications": ["Animal Flow Instructor", "Movement Specialist"]
+  },
+  {
+    "id": 13,
+    "gymId": 5,
+    "name": "Swastika Thapa",
+    "speciality": "Strength & Conditioning",
+    "bio": "Helps members improve general fitness through resistance exercises, structured routines, and progressive strength development.",
+    "rating": 4.7,
+    "image": "images/trainer-swastika-thapa.jpg",
+    "certifications": ["Certified Personal Trainer", "Fitness Programming"]
+  },
+  {
+    "id": 14,
+    "gymId": 5,
+    "name": "Anish Dong",
+    "speciality": "Reformer Pilates",
+    "bio": "Specialises in reformer-based Pilates sessions focusing on controlled movement, posture, core stability, and flexibility.",
+    "rating": 4.9,
+    "image": "images/trainer-anish-dong.jpg",
+    "certifications": ["Reformer Pilates Instructor", "Pilates Mat Certification"]
+  },
+  {
+    "id": 15,
+    "gymId": 5,
+    "name": "Dawa Tamang",
+    "speciality": "Barre Fitness",
+    "bio": "Combines ballet-inspired movements, isometric exercises, and controlled strength work in structured barre sessions.",
+    "rating": 4.8,
+    "image": "images/trainer-dawa-tamang.jpg",
+    "certifications": ["Barre Instructor Certification", "Group Fitness Instruction"]
+  },
+  {
+    "id": 16,
+    "gymId": 6,
+    "name": "Anmol Ghimire",
+    "speciality": "Strength & Conditioning",
+    "bio": "Supports members with general fitness, resistance training, and strength development through structured gym sessions.",
+    "rating": 4.6,
+    "image": "images/trainer-anmol-ghimire.jpg",
+    "certifications": ["Certified Personal Trainer", "Strength Training"]
+  },
+  {
+    "id": 17,
+    "gymId": 6,
+    "name": "Unisha Chaulagain",
+    "speciality": "Brazilian Jiu-Jitsu",
+    "bio": "Teaches grappling fundamentals, positional control, escapes, and submission techniques for beginner and intermediate students.",
+    "rating": 4.9,
+    "image": "images/trainer-unisha-chaulagain.jpg",
+    "certifications": ["Brazilian Jiu-Jitsu Coaching", "Grappling Instruction"]
+  },
+  {
+    "id": 18,
+    "gymId": 6,
+    "name": "Rupesh Gurung",
+    "speciality": "Kickboxing",
+    "bio": "Leads technical kickboxing sessions covering combinations, footwork, pad work, and striking conditioning.",
+    "rating": 4.8,
+    "image": "images/trainer-rupes-gurung.jpg",
+    "certifications": ["Kickboxing Instructor", "Combat Sports Coaching"]
+  },
+  {
+    "id": 19,
+    "gymId": 7,
+    "name": "Sobita Gautam",
+    "speciality": "Strength & Conditioning",
+    "bio": "Designs general fitness programmes combining resistance training, conditioning, and progressive exercise routines.",
+    "rating": 4.9,
+    "image": "images/trainer-sobita-gautam.jpg",
+    "certifications": ["Certified Personal Trainer", "Strength and Conditioning"]
+  },
+  {
+    "id": 20,
+    "gymId": 7,
+    "name": "Balendra Shah",
+    "speciality": "HYROX Training",
+    "bio": "Prepares athletes for hybrid fitness competitions through running intervals, sled work, rowing, and functional endurance stations.",
+    "rating": 4.8,
+    "image": "images/trainer-balendra-shah.jpg",
+    "certifications": ["HYROX Coaching", "Functional Fitness Training"]
+  },
+  {
+    "id": 21,
+    "gymId": 7,
+    "name": "Samuel Lammichhane",
+    "speciality": "Aerial Yoga",
+    "bio": "Teaches aerial yoga using suspended fabric hammocks to explore supported poses, balance, flexibility, and movement.",
+    "rating": 4.9,
+    "image": "images/trainer-samuel-lammichane.jpg",
+    "certifications": ["Aerial Yoga Instructor", "Yoga Teaching Certification"]
+  },
+  {
+    "id": 22,
+    "gymId": 8,
+    "name": "Hannah Bhandari",
+    "speciality": "Strength & Conditioning",
+    "bio": "Helps members build general fitness through structured exercise routines, resistance training, and progressive workouts.",
+    "rating": 4.8,
+    "image": "images/trainer-hannah-bhandari.jpg",
+    "certifications": ["Certified Personal Trainer", "Fitness Instruction"]
+  },
+  {
+    "id": 23,
+    "gymId": 8,
+    "name": "Ram Scott",
+    "speciality": "Vinyasa Yoga",
+    "bio": "Leads flowing yoga sequences that connect breath with movement, focusing on balance, flexibility, and mindful transitions.",
+    "rating": 4.9,
+    "image": "images/trainer-ram-scott.jpg",
+    "certifications": ["Vinyasa Yoga Instructor", "Yoga Teaching Certification"]
+  },
+  {
+    "id": 24,
+    "gymId": 8,
+    "name": "Sudhir Anderson",
+    "speciality": "Dance Fitness",
+    "bio": "Combines choreographed dance routines with aerobic exercise to create energetic group fitness sessions.",
+    "rating": 4.7,
+    "image": "images/trainer-sudhir-anderson.jpg",
+    "certifications": ["Dance Fitness Instructor", "Group Exercise Certification"]
+  }
+]
