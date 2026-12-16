@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "name": "Iron District",
-    "slug": "iron-district",
+    "name": "Lalit Forge Lab",
+    "slug": "lalit-forge-lab",
     "description": "A focused strength and conditioning gym.",
     "address": "Kupondole",
     "city": "Lalitpur",
@@ -13,8 +13,8 @@
   },
   {
     "id": 2,
-    "name": "Metal Fitness",
-    "slug": "metal-fitness",
+    "name": "Gothatar Peak Athletics",
+    "slug": "gothatar-peak-athletics",
     "description": "Community-driven weight training and functional fitness studio.",
     "address": "Gothatar",
     "city": "Kathmandu",
@@ -25,8 +25,8 @@
   },
   {
     "id": 3,
-    "name": "Summit Barbell Club",
-    "slug": "summit-barbell-club",
+    "name": "Jhamsi Lift Collective",
+    "slug": "jhamsi-lift-collective",
     "description": "Powerlifting and Olympic weightlifting facility with calibrated plates.",
     "address": "Jhamsikhel",
     "city": "Lalitpur",
@@ -37,8 +37,8 @@
   },
   {
     "id": 4,
-    "name": "Pulse Movement Studio",
-    "slug": "pulse-movement-studio",
+    "name": "Bagmati Pulse Hub",
+    "slug": "bagmati-pulse-hub",
     "description": "Boutique studio specializing in HIIT, cycling, and mobility classes.",
     "address": "Lazimpat",
     "city": "Kathmandu",
@@ -49,8 +49,8 @@
   },
   {
     "id": 5,
-    "name": "Patan Core & Conditioning",
-    "slug": "patan-core-and-conditioning",
+    "name": "Patan Core Pavilion",
+    "slug": "patan-core-pavilion",
     "description": "Modern training space combining Pilates, kettlebells, and core conditioning.",
     "address": "Pulchowk",
     "city": "Lalitpur",
@@ -61,8 +61,8 @@
   },
   {
     "id": 6,
-    "name": "Himalayan Combat & Fitness",
-    "slug": "himalayan-combat-and-fitness",
+    "name": "Baneshwor Strike Yard",
+    "slug": "baneshwor-strike-yard",
     "description": "Boxing, Muay Thai conditioning, and high-intensity turf workouts.",
     "address": "New Baneshwor",
     "city": "Kathmandu",
@@ -73,8 +73,8 @@
   },
   {
     "id": 7,
-    "name": "Zenith Athletic House",
-    "slug": "zenith-athletic-house",
+    "name": "Shivapuri Athletic Loft",
+    "slug": "shivapuri-athletic-loft",
     "description": "Full-service fitness center with sauna recovery and guided group sessions.",
     "address": "Maharajgunj",
     "city": "Kathmandu",
@@ -85,8 +85,8 @@
   },
   {
     "id": 8,
-    "name": "South Valley Yoga & Flow",
-    "slug": "south-valley-yoga-and-flow",
+    "name": "Sanepa Prana Sanctuary",
+    "slug": "sanepa-prana-sanctuary",
     "description": "Calm movement studio offering Vinyasa, Yin yoga, and recovery sessions.",
     "address": "Sanepa",
     "city": "Lalitpur",
