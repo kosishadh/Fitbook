@@ -9,7 +9,7 @@
     "rating": 4.8,
     "priceRange": "NPR 800-1500",
     "facilities": ["Free weights", "Showers", "Strength floor"],
-    "image": "images/iron-district.jpg"
+    "image": "images/lalit-forge-lab.jpg"
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
     "rating": 4.6,
     "priceRange": "NPR 600-1200",
     "facilities": ["Free weights", "Squat racks", "Cardio zone", "Lockers"],
-    "image": "images/metal-fitness.jpg"
+    "image": "images/gothatar-peak-athletics.jpg"
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
     "rating": 4.9,
     "priceRange": "NPR 1000-1800",
     "facilities": ["Olympic platforms", "Free weights", "Coaching", "Showers"],
-    "image": "images/summit-barbell-club.jpg"
+    "image": "images/jhamsi-lift-collective.jpg"
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
     "rating": 4.7,
     "priceRange": "NPR 900-1600",
     "facilities": ["Cycling studio", "Group class room", "Showers", "Lockers"],
-    "image": "images/pulse-movement-studio.jpg"
+    "image": "images/bagmati-pulse-hub.jpg"
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
     "rating": 4.7,
     "priceRange": "NPR 850-1500",
     "facilities": ["Pilates mats", "Kettlebells", "Changing rooms", "Cafe"],
-    "image": "images/patan-core-and-conditioning.jpg"
+    "image": "images/patan-core-pavilion.jpg"
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
     "rating": 4.5,
     "priceRange": "NPR 750-1400",
     "facilities": ["Heavy bags", "Boxing ring", "Turf lane", "Showers"],
-    "image": "images/himalayan-combat-and-fitness.jpg"
+    "image": "images/baneshwor-strike-yard.jpg"
   },
   {
     "id": 7,
@@ -81,7 +81,7 @@
     "rating": 4.8,
     "priceRange": "NPR 1200-2200",
     "facilities": ["Strength floor", "Cardio deck", "Steam & sauna", "Parking"],
-    "image": "images/zenith-athletic-house.jpg"
+    "image": "images/shivapuri-athletic-loft.jpg"
   },
   {
     "id": 8,
@@ -93,6 +93,6 @@
     "rating": 4.9,
     "priceRange": "NPR 700-1300",
     "facilities": ["Heated studio", "Yoga props", "Herbal tea bar", "Lockers"],
-    "image": "images/south-valley-yoga-and-flow.jpg"
+    "image": "images/sanepa-prana-sanctuary.jpg"
   }
 ]

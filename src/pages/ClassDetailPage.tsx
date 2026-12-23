@@ -1,11 +1,11 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import EmptyState from "../components/EmptyState";
 import ErrorMessage from "../components/ErrorMessage";
 import LoadingSpinner from "../components/LoadingSpinner";
-import { getGyms, getTrainers } from "../services/dataService";
+import MediaBox from "../components/MediaBox";
+import { useDirectoryData } from "../hooks/useDirectoryData";
 import { useClassStore } from "../store/classStore";
-import type { Gym, Trainer } from "../types";
 
 export default function ClassDetailPage() {
   const { id } = useParams<{ id: string }>();
@@ -18,94 +18,127 @@ export default function ClassDetailPage() {
   const classError = useClassStore((state) => state.error);
   const fetchClasses = useClassStore((state) => state.fetchClasses);
 
-  const [gym, setGym] = useState<Gym | null>(null);
-  const [trainer, setTrainer] = useState<Trainer | null>(null);
-  const [loadingDetails, setLoadingDetails] = useState(true);
-  const [detailsError, setDetailsError] = useState("");
-
-  async function loadRelatedDetails() {
-    setLoadingDetails(true);
-    setDetailsError("");
-
-    try {
-      const [gyms, trainers] = await Promise.all([getGyms(), getTrainers()]);
-      setGym(gyms.find((item) => item.id === fitnessClass?.gymId) ?? null);
-      setTrainer(
-        trainers.find((item) => item.id === fitnessClass?.trainerId) ?? null,
-      );
-    } catch {
-      setDetailsError("Could not load the gym and trainer details.");
-    } finally {
-      setLoadingDetails(false);
-    }
-  }
+  const {
+    gyms,
+    trainers,
+    loading: loadingDirectory,
+    error: directoryError,
+    retry: retryDirectory,
+  } = useDirectoryData();
 
   useEffect(() => {
     void fetchClasses();
   }, [fetchClasses]);
 
-  useEffect(() => {
-    if (fitnessClass) {
-      void loadRelatedDetails();
-    } else if (!loadingClasses && !classError) {
-      setLoadingDetails(false);
-    }
-  }, [fitnessClass, loadingClasses, classError]);
-
-  if (classError || detailsError) {
+  if (classError || directoryError) {
     return (
-      <ErrorMessage
-        message={classError || detailsError}
-        onRetry={() => {
-          void fetchClasses();
-          if (fitnessClass) void loadRelatedDetails();
-        }}
-      />
+      <div className="container">
+        <ErrorMessage
+          message={classError || directoryError}
+          onRetry={() => {
+            void fetchClasses();
+            retryDirectory();
+          }}
+        />
+      </div>
     );
   }
 
-  if (loadingClasses || loadingDetails) {
-    return <LoadingSpinner />;
+  if (loadingClasses || loadingDirectory) {
+    return (
+      <div className="container">
+        <LoadingSpinner />
+      </div>
+    );
   }
 
   if (!fitnessClass) {
     return (
-      <EmptyState
-        title="Class not found"
-        message="This class may have been removed or the link may be incorrect."
-      />
+      <div className="container">
+        <EmptyState
+          title="Class not found"
+          message="This class may have been removed or the link may be incorrect."
+        />
+      </div>
     );
   }
 
+  const gym = gyms.find((item) => item.id === fitnessClass.gymId) ?? null;
+  const trainer =
+    trainers.find((item) => item.id === fitnessClass.trainerId) ?? null;
+  const booked = fitnessClass.bookedCount ?? 0;
+  const spotsLeft = Math.max(0, fitnessClass.capacity - booked);
+
   return (
-    <article className="class-detail">
-      <Link to="/classes">Back to classes</Link>
-      <h1>{fitnessClass.title}</h1>
-      <p>
-        {fitnessClass.category} · {fitnessClass.level}
-      </p>
+    <div className="container detail-page">
+      <Link to="/classes" className="back-link">
+        <span aria-hidden="true">←</span>
+        <span>Back to classes</span>
+      </Link>
 
-      <dl>
-        <dt>Gym</dt>
-        <dd>{gym?.name ?? "Gym details unavailable"}</dd>
+      <article className="detail-card">
+        <MediaBox
+          className="detail-hero-media"
+          src={`${import.meta.env.BASE_URL}${fitnessClass.image}`}
+          alt={fitnessClass.name}
+        />
+        <div className="detail-body">
+          <div className="card-meta-row">
+            <span className="pill-badge">
+              {fitnessClass.category} · {fitnessClass.difficulty}
+            </span>
+            <span className="price-tag">NPR {fitnessClass.price}</span>
+          </div>
 
-        <dt>Trainer</dt>
-        <dd>{trainer?.name ?? "Trainer details unavailable"}</dd>
+          <h1 className="detail-title">{fitnessClass.name}</h1>
+          <p className="detail-subtitle">
+            {gym ? `${gym.name} (${gym.address}, ${gym.city})` : "Studio"}
+            {trainer ? ` · Led by ${trainer.name}` : ""}
+          </p>
 
-        <dt>Starts</dt>
-        <dd>{new Date(fitnessClass.startsAt).toLocaleString()}</dd>
+          <dl className="detail-specs">
+            <div className="detail-spec-item">
+              <dt>Gym</dt>
+              <dd>
+                {gym ? (
+                  <Link to={`/gyms/${gym.id}`} className="card-link">
+                    {gym.name}
+                  </Link>
+                ) : (
+                  "Gym details unavailable"
+                )}
+              </dd>
+            </div>
+            <div className="detail-spec-item">
+              <dt>Trainer</dt>
+              <dd>{trainer?.name ?? "Trainer details unavailable"}</dd>
+            </div>
+            <div className="detail-spec-item">
+              <dt>Schedule</dt>
+              <dd>{fitnessClass.schedule}</dd>
+            </div>
+            <div className="detail-spec-item">
+              <dt>Duration</dt>
+              <dd>{fitnessClass.duration} minutes</dd>
+            </div>
+            <div className="detail-spec-item">
+              <dt>Price</dt>
+              <dd>NPR {fitnessClass.price}</dd>
+            </div>
+            <div className="detail-spec-item">
+              <dt>Availability</dt>
+              <dd>
+                {spotsLeft} of {fitnessClass.capacity} spots left
+              </dd>
+            </div>
+          </dl>
 
-        <dt>Duration</dt>
-        <dd>{fitnessClass.durationMinutes} minutes</dd>
-
-        <dt>Capacity</dt>
-        <dd>
-          {fitnessClass.bookedCount} of {fitnessClass.capacity} booked
-        </dd>
-      </dl>
-
-      <h2>About this class</h2>
-      <p>{fitnessClass.description}</p>
-    </article>
+          <div className="page-section" style={{ paddingBottom: 0 }}>
+            <h2 className="section-title">About this class</h2>
+            <p className="detail-description">{fitnessClass.description}</p>
+          </div>
+        </div>
+      </article>
+    </div>
   );
 }

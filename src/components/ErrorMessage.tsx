@@ -10,7 +10,7 @@ export default function ErrorMessage({
   return (
     <section className="error-message" role="alert">
       <p>{message}</p>
-      <button type="button" onClick={onRetry}>
+      <button type="button" className="btn btn-dark" onClick={onRetry}>
         Try again
       </button>
     </section>

@@ -1,58 +1,54 @@
-import { useEffect, useState } from "react";
+import EmptyState from "../components/EmptyState";
+import ErrorMessage from "../components/ErrorMessage";
 import GymCard from "../components/GymCard";
 import LoadingSpinner from "../components/LoadingSpinner";
-import ErrorMessage from "../components/ErrorMessage";
-import EmptyState from "../components/EmptyState";
-import { getGyms } from "../services/dataService";
-import type { Gym } from "../types";
+import { useDirectoryData } from "../hooks/useDirectoryData";
 
 export default function GymsPage() {
-  const [gyms, setGyms] = useState<Gym[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
-
-  async function loadGyms() {
-    setLoading(true);
-    setError("");
-
-    try {
-      const result = await getGyms();
-      setGyms(result);
-    } catch {
-      setError("Could not load gyms.");
-    } finally {
-      setLoading(false);
-    }
-  }
-
-  useEffect(() => {
-    void loadGyms();
-  }, []);
+  const { gyms, loading, error, retry } = useDirectoryData();
 
   if (error) {
-    return <ErrorMessage message={error} onRetry={() => void loadGyms()} />;
+    return (
+      <div className="container">
+        <ErrorMessage message={error} onRetry={retry} />
+      </div>
+    );
   }
 
   if (loading) {
-    return <LoadingSpinner />;
+    return (
+      <div className="container">
+        <LoadingSpinner />
+      </div>
+    );
   }
 
   if (gyms.length === 0) {
     return (
-      <EmptyState
-        title="No gyms available"
-        message="Please check back later."
-      />
+      <div className="container">
+        <EmptyState
+          title="No gyms available"
+          message="Please check back later."
+        />
+      </div>
     );
   }
 
   return (
-    <section>
-      <h1>Gym Directory</h1>
-      <div className="gym-grid">
-        {gyms.map((gym) => (
-          <GymCard key={gym.id} gym={gym} />
-        ))}
+    <section className="page-section">
+      <div className="container">
+        <header className="page-header">
+          <h1 className="page-title">Gym Directory</h1>
+          <p className="page-subtitle">
+            Browse {gyms.length} fitness studios across Kathmandu and Lalitpur.
+          </p>
+        </header>
+
+        <div className="gym-grid">
+          {gyms.map((gym) => (
+            <GymCard key={gym.id} gym={gym} />
+          ))}
+        </div>
       </div>
     </section>
   );
